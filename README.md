@@ -29,5 +29,3 @@ The project uses publicly available industry and economic information. Sources a
 ## Purpose
 
 This project demonstrates how business analytics can be applied to industry research and financial decision-making. It is an independent educational project and does not contain confidential client information.
-
-**Independent Portfolio Project**
